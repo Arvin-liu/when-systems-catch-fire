@@ -1,0 +1,24 @@
+{
+  "registry_status": "CANDIDATE_NOT_EFFECTIVE",
+  "formal_baseline": "509d49e0b26216ce5443d5c3677aed6c4da4ef4b",
+  "domains": [
+    {
+      "domain_id": "charter_version_lifecycle",
+      "name_zh": "宪章版本生命周期",
+      "definition": "追踪宪章版本从提议、生效到被取代或撤回的状态，并保存批准依据、版本和修订谱系。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/a9e8f8b313cdc4b97c5c85734f3a830f6d06d338",
+      "maintenance_and_recovery_ref": "https://github.com/Arvin-liu/1111/commit/1bae8baeaeadbda6144a376a58b7253df12df666"
+    }
+  ],
+  "component_relationship_decisions": [
+    {
+      "component_id": "charter_system_r1",
+      "domain_id": "charter_version_lifecycle",
+      "relationship_type": "primary",
+      "scope": ["宪章版本", "生效状态", "修订谱系"],
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/ef1f06739eea38c6c02bc23eaa03aa2b110aa958"
+    }
+  ]
+}
