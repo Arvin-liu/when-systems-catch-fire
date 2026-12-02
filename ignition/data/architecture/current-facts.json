@@ -306,7 +306,7 @@
     },
     {
       "path": "ignition/data/operations/project-components.json",
-      "sha256": "4438a2e4ad152c1c596f6f4a59c8e83c6080053355592132bf2194320b9ddb0e"
+      "sha256": "071c30b17e3d8954445773f8435f2c40e396dc312e86d7b062f87c91380be2a7"
     },
     {
       "path": "ignition/data/operations/steering/current-state-r1.json",
