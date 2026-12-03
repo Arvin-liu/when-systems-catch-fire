@@ -1,0 +1,155 @@
+{
+  "registry_status": "CANDIDATE_NOT_EFFECTIVE",
+  "formal_baseline": "509d49e0b26216ce5443d5c3677aed6c4da4ef4b",
+  "domains": [
+    {
+      "domain_id": "charter_version_lifecycle",
+      "name_zh": "宪章版本生命周期",
+      "definition": "追踪宪章版本从提议、生效到被取代或撤回的状态，并保存批准依据、版本和修订谱系。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/a9e8f8b313cdc4b97c5c85734f3a830f6d06d338",
+      "maintenance_and_recovery_ref": "https://github.com/Arvin-liu/1111/commit/1bae8baeaeadbda6144a376a58b7253df12df666"
+    },
+    {
+      "domain_id": "research_case_coordination",
+      "name_zh": "研究案例协调",
+      "definition": "在单个研究案例内记录过程状态、研究义务及其依赖、材料引用和审查记录，并从案例记录生成有界交接投影。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/9467866a134f6ec7f8b38ee62b20878022fb68c4"
+    },
+    {
+      "domain_id": "knowledge_reading_projection",
+      "name_zh": "知识阅读与检索投影",
+      "definition": "将已有来源记录组织为面向读者的导航、检索与历史别名入口，展示来源标注的状态和适用边界，并提供可回溯的来源引用。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/9467866a134f6ec7f8b38ee62b20878022fb68c4"
+    },
+    {
+      "domain_id": "writing_and_publication_production",
+      "name_zh": "写作与出版制作",
+      "definition": "在既有来源、主张边界和材料用途约束下制作具名作品，记录审查意见的处理、成稿版本及修订谱系，供有权主体按版本决定发布。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/9467866a134f6ec7f8b38ee62b20878022fb68c4"
+    },
+    {
+      "domain_id": "source_material_binding",
+      "name_zh": "来源材料身份绑定",
+      "definition": "将具名来源标识与本次使用的材料内容建立可复核的对应，记录核对依据、结果以及可追溯到的材料范围。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/9467866a134f6ec7f8b38ee62b20878022fb68c4"
+    },
+    {
+      "domain_id": "material_use_eligibility",
+      "name_zh": "材料用途资格",
+      "definition": "针对具名材料的特定版本和拟定用途，依据可追溯的权利记录与适用规则，记录使用条件、限制及需要有权主体进一步判断的事项。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/9467866a134f6ec7f8b38ee62b20878022fb68c4"
+    },
+    {
+      "domain_id": "research_method_specification",
+      "name_zh": "科研方法约定",
+      "definition": "为具名研究问题记录方法版本、适用范围、比较基准和判定条件，并保留执行偏差与原约定的对应，使结果可以按当时采用的方法复核。",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/9467866a134f6ec7f8b38ee62b20878022fb68c4"
+    }
+  ],
+  "component_relationship_decisions": [
+    {
+      "component_id": "charter_system_r1",
+      "domain_id": "charter_version_lifecycle",
+      "relationship_type": "primary",
+      "scope": [
+        "宪章版本",
+        "生效状态",
+        "修订谱系"
+      ],
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/ef1f06739eea38c6c02bc23eaa03aa2b110aa958"
+    },
+    {
+      "component_id": "research_pack_reos_light",
+      "domain_id": "research_case_coordination",
+      "relationship_type": "primary",
+      "scope": [
+        "案例内过程记录与交接投影。"
+      ],
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/82397d9e9879ec6e5092979ba764e3b8fb452481"
+    },
+    {
+      "component_id": "human_knowledge_surfaces",
+      "domain_id": "knowledge_reading_projection",
+      "relationship_type": "primary",
+      "scope": [
+        "阅读导航与来源回指。"
+      ],
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/82397d9e9879ec6e5092979ba764e3b8fb452481"
+    },
+    {
+      "component_id": "research_workflow_slot",
+      "domain_id": "source_material_binding",
+      "relationship_type": "primary",
+      "scope": [
+        "已核实的适配器绑定和字段交接。"
+      ],
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/82397d9e9879ec6e5092979ba764e3b8fb452481"
+    },
+    {
+      "component_id": "zhiyuan_method",
+      "domain_id": "writing_and_publication_production",
+      "relationship_type": "participating",
+      "scope": [
+        "写作表达的方法支持。"
+      ],
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/82397d9e9879ec6e5092979ba764e3b8fb452481"
+    }
+  ],
+  "handoff_conventions": [
+    {
+      "handoff_id": "A",
+      "source_ref": "material_use_eligibility",
+      "source_kind": "candidate_domain",
+      "receiving_domain_id": "writing_and_publication_production",
+      "related_relation_id": "REL-R0-06",
+      "relation_status": "candidate_inference",
+      "operational_verification": "not_observed",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/40f579d0408f1378dd8e1673449282d38e5bc7ea",
+      "inputs": "资格记录提供材料标识、版本或内容指纹、适用的拟用范围、决定引用和使用条件。存在多个拟用范围时分别核对。",
+      "outputs": "具名作品的出版清单或现有审查记录引用资格决定，记明实际采用范围、作品 ID 和该版摘要，以及尚未满足的条件。若修订改变材料或用途，重新核对受影响的引用。",
+      "handoff_evidence": "制作侧记录可从同一版作品回指资格决定和材料身份。接收者核对材料版本一致、实际用途落在获准范围内，并记录核对结论。作品发布授权按版单独引用。",
+      "authority_boundary": "有权主体按材料及用途作资格判断。制作侧记录采用范围、审查处置和成稿版本。具体作品版本的发布由有权主体另行决定。",
+      "failure_handling": "由本次授权指定的制作侧接收者记录缺项。材料、用途或条件不匹配时，将该处用途留待处理，交资格决定者澄清或由制作侧调整采用方式，再核对相应作品版本。发布决定者据实际状态处置该版。"
+    },
+    {
+      "handoff_id": "B",
+      "source_ref": "object_local_canonical_knowledge_evidence_records",
+      "source_kind": "object_local_record",
+      "receiving_domain_id": "knowledge_reading_projection",
+      "related_relation_id": "REL-R0-03",
+      "relation_status": "candidate_inference",
+      "operational_verification": "not_observed",
+      "decision_scope": "第二阶段候选蓝图",
+      "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/40f579d0408f1378dd8e1673449282d38e5bc7ea",
+      "inputs": "源对象提供身份、变更后的状态、固定记录引用与适用的纠正材料。按 ITERATION §5.5 指明受影响的读者入口、历史别名及替代表述。",
+      "outputs": "更新受影响的 Knowledge 配置及现有生成产物，保留源变更引用、受影响别名、生成清单的输入输出指纹和验证结果。",
+      "handoff_evidence": "建议按次指定投影接收者及验收者。接收者在现有迭代记录关联源变更和影响范围。验收者比对源状态与配置，核对具体别名或入口及回链，再核对生成器清单与验证结果。证据支持仓库投影刷新，读者实际收到更新另取证。",
+      "authority_boundary": "源对象授权者决定原记录状态；投影承接者据该记录维护呈现和回指。按次委派与验收安排仍待裁决。",
+      "failure_handling": "缺源引用或状态有歧义时，由接收者记录未完成项，交源对象澄清。配置、生成或验证失败时，由该次指定执行者修正投影并重新提交验收。恢复执行者由该次委派指定。"
+    }
+  ],
+  "registry_maintenance": {
+    "component_id": "project_component_registry",
+    "scope": [
+      "文件结构",
+      "身份引用",
+      "决定追溯",
+      "候选状态"
+    ],
+    "decision_scope": "第二阶段候选蓝图",
+    "owner_decision_ref": "https://github.com/Arvin-liu/1111/commit/b7cecf9960dcd0d946c62ccb046d234574d02dcf"
+  }
+}

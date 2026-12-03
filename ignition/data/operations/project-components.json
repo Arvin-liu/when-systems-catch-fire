@@ -1034,6 +1034,7 @@
         "visible": false
       },
       "path_patterns": [
+        "data/operations/phase2-responsibility-domains.json",
         "data/operations/project-components.json",
         "schemas/operations/project-components.schema.json"
       ]
