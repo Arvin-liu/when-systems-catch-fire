@@ -431,14 +431,14 @@ def render_projection(registry: dict[str, Any], actor_registry: dict[str, Any] |
             "",
             f"**仍有阻断：** {blockers}",
             "",
-            f"**证据：** [正式 PR]({source['pull_request_url']}) / [1111 回执 PR #{evidence['relay_pull_request']}]({evidence['relay_pull_request_url']}) / [快照 registry](./data/operations/stage-snapshots.json) / [责任主体 registry](./data/operations/responsibility-actors.json)",
+            f"**证据：** [正式 PR]({source['pull_request_url']}) / [1111 回执 PR #{evidence['relay_pull_request']}]({evidence['relay_pull_request_url']}) / [快照 registry](../../data/operations/stage-snapshots.json) / [责任主体 registry](../../data/operations/responsibility-actors.json)",
             "",
             f"**Claim ceiling：** {item['claim_ceiling']}", "",
         ])
     lines.extend([
         "阶段记录可被后继快照修订、替代或撤回；历史仍保留。Agent 只能提交 `stage snapshot request`，不能自行声称已进入 Main。",
         "",
-        "[查看制度、状态图与发布门](./docs/operations/stage-snapshot-publication.md) / [查看全部机器记录](./data/operations/stage-snapshots.json)",
+        "[查看制度、状态图与发布门](../operations/stage-snapshot-publication.md) / [查看全部机器记录](../../data/operations/stage-snapshots.json)",
         "",
     ])
     return "\n".join(lines)
